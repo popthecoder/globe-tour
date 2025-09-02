@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Globe Tour</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+    
+<header class="navbar">
+
+    <div class="nav-container">
+
+    <a href="#" class="logo">Globe<span class="dot">●</span></a>
+    
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+
+    <nav class="nav-link">
+
+        <a href="#"> Overview</a>
+        <a href="#"> Example </a>
+        <a href="#" class="active"> Tour </a>
+        <a href="#"> Blog</a>
+        <a href="#"> Help </a>
+        <a class="btn" href="#">Download</a>
+
+    </nav>
+
+    </div>
+
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-inner">
+            <h1>Globe <span class="accent"> Tour </span></h1>
+            <p class="sub">
+                Build your first machine learning model in ten minutes. No code or experience required.
+            </p>
+
+            <!-- Preview card -->
+            <figure class="preview">
+                <img src="./image/lobe clone.jpg" alt="app Preview image">
+            </figure>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="cta-inner">
+            <h2>Train your app<br>with Lobe</h2>
+            <a href="#" class="btn btn-lg">Download</a>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+
+    <div class="container footer-grid">
+        <div>
+            <h3 class="logo">Globe<span class="dot">●</span></h3>
+            <p class="fine">
+                A product by Microsoft.<br>
+                All rights reserved.<br>
+                © Microsoft 2021
+            </p>
+        </div>
+
+        <nav aria-label="General">
+            <h4>General</h4>
+            <a href="#">Notice</a>
+            <a href="#">License</a>
+            <a href="#">Press Inquiry</a>
+            <a href="#">Press Images</a>
+        </nav>
+
+        <nav aria-label="Resources">
+            <h4>Resources</h4>
+            <a href="#">Help</a>
+            <a href="#">Tour</a>
+            <a href="#">Contact</a>
+            <a href="#">Privacy</a>
+        </nav>
+    </div>
+
+</footer>
+
+<script>
+  const toggleBtn = document.querySelector('.menu-toggle');
+  const navLinks = document.querySelector('.nav-link');
+
+  toggleBtn.addEventListener('click', () => {
+    navLinks.classList.toggle('show');
+  });
+</script>
+
+
+</body>
+</html>
